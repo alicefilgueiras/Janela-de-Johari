@@ -32,3 +32,8 @@
 * **Comunicação mais clara e madura:** alinhar intenção e impacto reduz mal-entendidos e fortalece a confiança nas relações e no trabalho em equipe.
 * **Equilíbrio entre abrir-se e resguardar-se:** compartilhar o que faz sentido aproxima as pessoas, enquanto respeitar limites pessoais mantém a autenticidade e a segurança emocional.
 * **Processo contínuo:** o autoconhecimento não termina em uma única atividade; ele amadurece conforme novas vivências e trocas acontecem.
+
+
+---
+
+**🎨 Meu portfólio -** https://alicefilgueiras.github.io/portifolio/
