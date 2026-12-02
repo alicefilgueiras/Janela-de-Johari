@@ -2,6 +2,10 @@
 
 <img width="1536" height="1024" alt="Janela de Johari" src="https://github.com/user-attachments/assets/009a86f1-8221-4b1d-bb66-1e863269991f" />
 
+
+
+---
+
 ## 📌 O que é
 
 * Criada pelos psicólogos **Joseph Luft** e **Harrington Ingham**, a **Janela de Johari** é uma ferramenta visual que mapeia como nos conhecemos e como somos percebidos por outras pessoas.
